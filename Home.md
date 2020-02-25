@@ -1,1 +1,1 @@
-Welcome to the quiz-maker wiki!
+Welcome to QuizMaker
