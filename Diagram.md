@@ -1,1 +1,1 @@
-image
+![Diagram](assets/quiz-maker-workflow-diagram.jpg)
